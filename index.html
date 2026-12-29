@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0">
-<title>????? ? ????? ?????????? ???????</title>
+<title>Брест · Живая новогодняя площадь</title>
 <style>
 html, body, #canvas { margin: 0; padding: 0; border: 0; }
 body { color: #f6efe0; background: radial-gradient(circle at 50% 38%, #0d1a34 0%, #040814 75%); font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; overflow: hidden; touch-action: none; }
@@ -22,11 +22,11 @@ body { color: #f6efe0; background: radial-gradient(circle at 50% 38%, #0d1a34 0%
 </style>
 </head>
 <body>
-<canvas id="canvas">??? ??????? ?? ???????????? WebGL / Canvas.</canvas>
-<noscript>??? ??????? 3D-??????? ????????? ???????? JavaScript.</noscript>
+<canvas id="canvas">Ваш браузер не поддерживает WebGL / Canvas.</canvas>
+<noscript>Для запуска 3D-площади требуется включить JavaScript.</noscript>
 <div id="status">
-  <div id="status-title">?????</div>
-  <div id="status-sub">????? ?????????? ??????? ? ???????? 3D-??????</div>
+  <div id="status-title">БРЕСТ</div>
+  <div id="status-sub">Живая новогодняя площадь · загрузка 3D-сцены…</div>
   <progress id="status-progress"></progress>
   <div id="status-pct"></div>
   <div id="status-notice"></div>
@@ -60,7 +60,7 @@ const engine = new Engine(GODOT_CONFIG);
   }
   const missing = Engine.getMissingFeatures({ threads: GODOT_THREADS_ENABLED });
   if (missing.length !== 0) {
-    displayFailureNotice('??????? ?? ???????????? ??????????? ???????: ' + missing.join(', '));
+    displayFailureNotice('Браузер не поддерживает необходимые функции: ' + missing.join(', '));
   } else {
     setStatusMode('progress');
     engine.startGame({
