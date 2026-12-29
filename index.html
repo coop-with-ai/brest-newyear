@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0">
 <title>Брест · Живая новогодняя площадь</title>
 <style>
-html, body, #canvas { margin: 0; padding: 0; border: 0; }
+html, body { width: 100%; height: 100%; margin: 0; padding: 0; border: 0; }
 body { color: #f6efe0; background: radial-gradient(circle at 50% 38%, #0d1a34 0%, #040814 75%); font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; overflow: hidden; touch-action: none; }
-#canvas { display: block; }
+#canvas { display: block; width: 100vw !important; height: 100dvh !important; margin: 0; padding: 0; border: 0; }
 #canvas:focus { outline: none; }
 #status { position: absolute; inset: 0; background: radial-gradient(circle at 50% 40%, #0e1c38 0%, #040814 78%); display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 14px; visibility: hidden; }
 #status-title { font-family: Georgia, 'Times New Roman', serif; font-size: clamp(26px, 4vw, 44px); letter-spacing: 0.14em; color: #ffe7b3; text-shadow: 0 2px 24px rgba(255, 200, 96, 0.38); text-align: center; margin: 0 16px; }
@@ -33,7 +33,7 @@ body { color: #f6efe0; background: radial-gradient(circle at 50% 38%, #0d1a34 0%
 </div>
 <script src="index.js"></script>
 <script>
-const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":22194772,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":22209876,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
 const GODOT_THREADS_ENABLED = false;
 const engine = new Engine(GODOT_CONFIG);
 (function () {
