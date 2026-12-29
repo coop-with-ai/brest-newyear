@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0">
-<title>Брест · Живая новогодняя площадь</title>
+<title>????? ? ????? ?????????? ???????</title>
 <style>
 html, body, #canvas { margin: 0; padding: 0; border: 0; }
 body { color: #f6efe0; background: radial-gradient(circle at 50% 38%, #0d1a34 0%, #040814 75%); font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; overflow: hidden; touch-action: none; }
@@ -22,18 +22,18 @@ body { color: #f6efe0; background: radial-gradient(circle at 50% 38%, #0d1a34 0%
 </style>
 </head>
 <body>
-<canvas id="canvas">Ваш браузер не поддерживает WebGL / Canvas.</canvas>
-<noscript>Для запуска 3D-площади требуется включить JavaScript.</noscript>
+<canvas id="canvas">??? ??????? ?? ???????????? WebGL / Canvas.</canvas>
+<noscript>??? ??????? 3D-??????? ????????? ???????? JavaScript.</noscript>
 <div id="status">
-  <div id="status-title">БРЕСТ</div>
-  <div id="status-sub">Живая новогодняя площадь · загрузка 3D-сцены…</div>
+  <div id="status-title">?????</div>
+  <div id="status-sub">????? ?????????? ??????? ? ???????? 3D-??????</div>
   <progress id="status-progress"></progress>
   <div id="status-pct"></div>
   <div id="status-notice"></div>
 </div>
 <script src="index.js"></script>
 <script>
-const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":22194068,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":22194756,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
 const GODOT_THREADS_ENABLED = false;
 const engine = new Engine(GODOT_CONFIG);
 (function () {
@@ -51,9 +51,7 @@ const engine = new Engine(GODOT_CONFIG);
     statusNotice.style.display = mode === 'notice' ? 'block' : 'none';
     statusMode = mode;
   }
-  function setStatusNotice(text) {
-    statusNotice.textContent = text;
-  }
+  function setStatusNotice(text) { statusNotice.textContent = text; }
   function displayFailureNotice(err) {
     console.error(err);
     setStatusNotice(err instanceof Error ? err.message : String(err));
@@ -62,7 +60,7 @@ const engine = new Engine(GODOT_CONFIG);
   }
   const missing = Engine.getMissingFeatures({ threads: GODOT_THREADS_ENABLED });
   if (missing.length !== 0) {
-    displayFailureNotice('Браузер не поддерживает необходимые функции: ' + missing.join(', '));
+    displayFailureNotice('??????? ?? ???????????? ??????????? ???????: ' + missing.join(', '));
   } else {
     setStatusMode('progress');
     engine.startGame({
